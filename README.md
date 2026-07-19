@@ -98,3 +98,7 @@ This project was built to practice:
 ## Note
 
 This is a learning project built for practicing Core PHP and MySQL fundamentals.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
